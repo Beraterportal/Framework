@@ -1,0 +1,18 @@
+{
+  "name": "vendor/framework",
+  "description": "A lightweight PHP framework",
+  "type": "library",
+  "require": {
+    "php": "^8.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "Framework\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Framework\\Tests\\": "tests/"
+    }
+  }
+}
