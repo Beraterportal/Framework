@@ -1,0 +1,88 @@
+# ==========================================
+# PHP
+# ==========================================
+
+# Composer
+/vendor/
+/composer.phar
+
+# PHPUnit
+.phpunit.cache/
+.phpunit.result.cache
+
+# PHPStan
+.phpstan/
+phpstan.neon.tmp
+
+# Psalm
+.psalm/
+psalm.xml.tmp
+
+# PHP-CS-Fixer
+.php-cs-fixer.cache
+
+# ==========================================
+# PhpStorm / JetBrains IDEs
+# ==========================================
+
+.idea/
+
+# ==========================================
+# Environment / Secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Logs
+# ==========================================
+
+*.log
+/logs/
+
+# ==========================================
+# Cache / Temporary files
+# ==========================================
+
+/cache/
+/tmp/
+/temp/
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.old
+
+# ==========================================
+# Operating Systems
+# ==========================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ==========================================
+# Coverage / Test Reports
+# ==========================================
+
+/coverage/
+/build/
+.phpunit-watcher.yml
+
+# ==========================================
+# Local Development
+# ==========================================
+
+docker-compose.override.yml
